@@ -1,0 +1,18 @@
+@keyframes slideIn {
+    0% {
+        transform: translateY(10%);
+    }
+    25% {
+        
+        transform:translateY(100%) scaleX(10%);
+    }
+    50% {
+        transform: rotate(50deg)  scaleX(50%)
+    };
+       
+    100% {
+        transform: translateY(0%);
+        rotate: (360deg);
+        scale: 50%;
+    }
+}

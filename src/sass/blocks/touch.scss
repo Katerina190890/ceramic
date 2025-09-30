@@ -1,0 +1,199 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.touch {
+
+    .just-validate-error-field {
+        border: none;
+        outline: 1px solid $error;
+    }
+
+    position: relative;
+    padding-top: 60px;
+
+    &__vase {
+        display: none;
+
+    }
+
+    &__wrapper {
+        margin-top: 60px;
+
+    }
+
+    &__img {
+        display: none;
+    }
+
+    &__fieldset {
+        border: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__label {
+        display: block;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 200%;
+        color: $black;
+
+        &:nth-child(2) {
+            margin-top: 8px;
+        }
+    }
+
+    &__input {
+        border: 1px solid #e2e1e5;
+        border-radius: 2px;
+        padding: 10px 15px;
+        width: 100%;
+        height: 48px;
+        background: rgb(255, 255, 255);
+
+
+        &:focus {
+            outline: 1px solid $black;
+            border: none;
+        }
+
+        &::placeholder {
+            font-size: 14px;
+            color: $disabled;
+        }
+    }
+
+    &__textarea {
+        border: 1px solid #e2e1e5;
+        border-radius: 2px;
+        padding: 10px 15px;
+        width: 100%;
+        height: 132px;
+        background: rgb(255, 255, 255);
+
+        input {
+            border-radius: 3px;
+        }
+
+        input:is(:-webkit-autofill, :autofill) {
+            border: 3px dotted orange;
+        }
+
+        &:focus {
+            outline: 1px solid $black;
+            border: none;
+        }
+
+        &::placeholder {
+            font-size: 14px;
+            color: $disabled;
+        }
+    }
+
+    &__check-block {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+
+        a {
+            color: #a22dc6;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+    }
+
+    &__checkbox {
+        width: 15px;
+        height: 15px;
+        margin-right: 15px;
+
+    }
+
+}
+
+.touch__check-block {
+    .just-validate-error-field {
+        outline: none;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .touch {
+        &__form {
+            width: 300px;
+            padding-left: 24px;
+        }
+
+        &__vase {
+            display: block;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            animation: slideIn 2s ease-in-out 2s infinite alternate;
+        }
+    }
+
+}
+
+@media screen and (min-width: 1200px) {
+    .touch {
+        &__wrapper {
+            flex-flow: nowrap;
+        }
+
+
+
+        &__img {
+            display: block;
+            width: 550px;
+            height: 340px;
+            object-fit: cover;
+            box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
+        }
+
+        &__form {
+            &:hover {
+
+                border: none;
+            }
+        }
+
+        &__textarea {
+            width: 300px;
+            height: 160px;
+        }
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .touch {
+        padding-top: 100px;
+
+        &__img {
+            width: 100%;
+            height: 356px;
+        }
+
+        &__fieldset {
+            display: flex;
+            column-gap: 45px;
+
+        }
+
+        &__form {
+            margin-left: 147px;
+            width: auto;
+        }
+
+        &__label,
+        &__check-block,
+        &__input,
+        &__textarea {
+            width: 300px;
+        }
+
+        &__vase {
+            right: 75px;
+        }
+
+    }
+}
